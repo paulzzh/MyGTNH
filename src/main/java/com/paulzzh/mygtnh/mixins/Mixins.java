@@ -49,7 +49,7 @@ public enum Mixins {
         .setPhase(Phase.LATE).addMixinClasses("nutrition.NormalizeMixin")
         .setApplyIf(() -> MyGTNHConfig.nu_nor)
     ),
-    GT_CAPE(new Builder("修改GT/GTNH赞助披风").addTargetedMod(TargetedMod.GREGTECH).setSide(Side.CLIENT)
+    GT_CAPE(new Builder("修改GT/GTNH赞助披风").addTargetedMod(TargetedMod.GREGTECH).setSide(Side.BOTH)
         .setPhase(Phase.LATE).addMixinClasses("gregtech.GTCapesLoaderMixin", "gregtech.GTCapesClientHandlerMixin", "gregtech.GTPacketBroadcastCapesMixin")
         .setApplyIf(() -> MyGTNHConfig.gt_cape)
     ),

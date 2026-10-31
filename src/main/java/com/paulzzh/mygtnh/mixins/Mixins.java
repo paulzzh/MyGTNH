@@ -70,7 +70,7 @@ public enum Mixins {
         .setApplyIf(() -> MyGTNHConfig.aroma_cape)
     ),
     JOURNEY_STAT(new Builder("禁用journeymap统计").addTargetedMod(TargetedMod.JOURNEYMAP).setSide(Side.CLIENT)
-        .setPhase(Phase.LATE).addMixinClasses("journeymap.ClientMixin", "journeymap.VersionCheckMixin")
+        .setPhase(Phase.LATE).addMixinClasses("journeymap.VersionCheckMixin")
         .setApplyIf(() -> MyGTNHConfig.journey_stat)
     ),
     MC_STAT(new Builder("禁用minecraft数据上报").addTargetedMod(TargetedMod.VANILLA).setSide(Side.BOTH)

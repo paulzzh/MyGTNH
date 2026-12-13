@@ -98,7 +98,7 @@ public class Utils {
                     break;
                 }
                 if (dim > 178) {
-                    name = "花园/虚空世界" + dim;
+                    name = "私人维度" + dim;
                 }
             }
         }

@@ -124,7 +124,7 @@ public class Utils {
             String msg = String.format("%s@%d,%d,%d,%s 产生维护问题:%s", name, c.posX, c.posY, c.posZ, dim, tool);
 
             MessageShareWaypoint wp = new MessageShareWaypoint();
-            wp.playerName = String.format("多方块维护|%s", tool);
+            wp.playerName = String.format("多方块维护|%s|%s", dim, tool);
             wp.waypointJson = String.format("{\"id\":\"%s_-%d,%d,%d\",\"name\":\"%s\",\"icon\":\"waypoint-normal.png\",\"x\":%d,\"y\":%d,\"z\":%d,\"r\":255,\"g\":0,\"b\":0,\"enable\":true,\"type\":\"Normal\",\"origin\":\"JourneyMap\",\"dimensions\":[%d]}",
                 name, c.posX, c.posY, c.posZ, name, m.posX, m.posY, m.posZ, dimid);
             wp.additionalInformation = "";
